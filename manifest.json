@@ -1,8 +1,7 @@
 {
 	"dependencies": {
 		"gdscript_script_test_runner": {
-			"url": "https://github.com/JohnnyHowe/gdscript-script-test-runner.git",
-			"revision": null
+			"url": "https://github.com/JohnnyHowe/gdscript-script-test-runner.git"
 		}
 	}
 }
