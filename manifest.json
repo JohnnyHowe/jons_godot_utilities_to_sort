@@ -2,6 +2,10 @@
 	"dependencies": {
 		"gdscript_script_test_runner": {
 			"url": "https://github.com/JohnnyHowe/gdscript-script-test-runner.git"
+		},
+		"integration_testing":
+		{
+			"url": "https://github.com/JohnnyHowe/godot-integration-testing"
 		}
 	}
 }
