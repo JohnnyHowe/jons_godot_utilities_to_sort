@@ -1,0 +1,9 @@
+{
+	"name": "jons_godot_utilities_to_sort",
+	"dependencies": {
+		"gdscript-script-test-runner": {
+			"url": "https://github.com/JohnnyHowe/gdscript-script-test-runner.git",
+			"revision": null
+		}
+	}
+}
